@@ -4,6 +4,10 @@
 
 在 iPhone 上复现问题时，点 **SDK** 悬浮按钮即可查看接口请求、埋点和用户属性。实时通信项目可再开启 WebSocket 日志。支持搜索、筛选失败和慢请求、复制详情，以及导出 JSON 和 JSONL 文件。
 
+![用 TraceDeck 筛选失败请求，从 HTTP 200 的响应中找到错误码 10023，核对 summary_failed 埋点并定位 WebSocket 超时。](assets/demo-zh.gif)
+
+19 秒 iPhone 模拟器演示，使用 [Demo 示例数据](Examples/DemoApp/Fixtures.swift)。
+
 **iOS 15+ · Swift 5.9+ · 零第三方依赖**。面板采用简体中文。由 App 主动写入记录，组件不拦截网络流量，不自动上传日志。
 
 > [!WARNING]

@@ -4,6 +4,10 @@
 
 Inspect HTTP requests and analytics events on the iPhone where you reproduce a bug. Add a WebSocket log when your app uses real-time communication. Tap the floating **SDK** button to inspect records, filter failures and slow requests, copy details, or export JSON and JSONL for a teammate.
 
+![TraceDeck filters failed HTTP requests, reveals error 10023 in a 200 response, checks the summary_failed event and isolates a WebSocket timeout.](assets/demo.gif)
+
+19-second iPhone simulator walkthrough with [sample data](Examples/DemoApp/Fixtures.swift).
+
 **iOS 15+ · Swift 5.9+ · zero third-party dependencies**. The panel UI is in Simplified Chinese. Your app supplies records through explicit calls. TraceDeck doesn't intercept traffic or upload logs.
 
 > [!WARNING]
